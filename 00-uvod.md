@@ -1,6 +1,6 @@
 # Komentár k zákonu č. 99/2024 Z. z. o centrálnom informačnom systéme štátnej služby a o zmene a doplnení zákona č. 55/2017 Z. z. o štátnej službe a o zmene a doplnení niektorých zákonov v znení neskorších predpisov
 
-> **Téma komentára:** Zákon č. 99/2024 Z. z. vytvára právny rámec pre **centrálny informačný systém štátnej služby (CISŠS)** — jednotný elektronický nástroj, prostredníctvom ktorého služobné úrady vedú systemizáciu a organizačnú štruktúru, obsadzujú štátnozamestnanecké miesta, overujú bezúhonnosť, evidujú štátnych zamestnancov, vzdelávanie a služobné preukazy a prostredníctvom ktorého Úrad vlády Slovenskej republiky analyzuje štátnu službu. Zákon je úzko previazaný so zákonom č. 55/2017 Z. z. o štátnej službe, ktorý v Čl. II súčasne novelizuje.
+> **Téma komentára:** Zákon č. 99/2024 Z. z. vytvára právny rámec pre **centrálny informačný systém štátnej služby** — jednotný elektronický nástroj, prostredníctvom ktorého služobné úrady vedú systemizáciu a organizačnú štruktúru, obsadzujú štátnozamestnanecké miesta, overujú bezúhonnosť, evidujú štátnych zamestnancov, vzdelávanie a služobné preukazy a prostredníctvom ktorého Úrad vlády Slovenskej republiky analyzuje štátnu službu. Zákon je úzko previazaný so zákonom č. 55/2017 Z. z. o štátnej službe, ktorý v Čl. II súčasne novelizuje.
 
 ## O tomto komentári
 
